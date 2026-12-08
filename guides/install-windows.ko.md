@@ -15,12 +15,11 @@
 
 ## 어떤 설치 파일을 받나요?
 
-설치 파일은 두 가지입니다. 하나만 받아 설치하십시오.
+설치 파일은 `issue-tracker_<버전>_Windows_x64-setup.exe` 하나입니다. 설치 마법사가 한국어로 나오고, 관리자 권한 없이 내 계정에 설치됩니다.
 
-| 파일 | 누구에게 |
-|---|---|
-| `Simple-Issue-Tracker_<버전>_Windows_x64-setup.exe` | **처음 설치하는 분께 권장합니다.** 설치 마법사가 한국어로 나오고, 관리자 권한 없이 내 계정에 설치됩니다. |
-| `Simple-Issue-Tracker_<버전>_Windows_x64.msi` | 회사가 MSI 로 배포하는 경우, 또는 예전에 MSI 파일로 설치해 쓰던 경우. 설치할 때 관리자 권한("예")이 필요합니다. 설치 화면은 [MSI 로 설치할 때](#msi-로-설치할-때)를 보십시오. |
+0.3.9 부터 MSI 파일은 제공하지 않습니다. 예전에 MSI(`...Windows_x64.msi`)로 설치해 쓰던 컴퓨터는 **설정 > 앱** 에서
+Simple Issue Tracker 를 먼저 제거한 뒤 setup.exe 로 설치하십시오. 데이터와 설정은 그대로 남습니다. 아래
+[MSI 로 설치할 때](#msi-로-설치할-때)는 0.3.8 이하의 MSI 를 쓰는 경우를 위해 남겨 둡니다.
 
 받는 곳은 [Releases 페이지](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest)의 **Assets** 이거나,
 관리자가 알려 준 곳(조직의 다운로드 화면 등)입니다.
@@ -118,8 +117,8 @@
 
    ![Completed](images/install-windows/11-setup-finish.png)
 
-> 예전 버전을 MSI 로 설치해 쓰던 컴퓨터는 MSI 로 계속 설치하십시오. setup.exe 와 MSI 를 둘 다 설치하면
-> 앱이 두 곳에 따로 설치됩니다.
+> 예전 버전을 MSI 로 설치해 쓰던 컴퓨터는 MSI 버전을 먼저 제거한 뒤 setup.exe 로 설치하십시오. setup.exe 와 MSI 를
+> 둘 다 설치하면 앱이 두 곳에 따로 설치됩니다.
 
 ### 7. 에이전트 안내 창 — "나중에"
 

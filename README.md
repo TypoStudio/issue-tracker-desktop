@@ -9,15 +9,20 @@ A desktop app for Simple Issue Tracker, for macOS and Windows.
 
 ## Download
 
-The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.7:
+The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.10:
 
-- macOS (Apple Silicon and Intel, 10.15 or later): [Simple-Issue-Tracker_0.3.7_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_macOS_universal.dmg)
-- Windows (x64), recommended: [Simple-Issue-Tracker_0.3.7_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_Windows_x64-setup.exe)
-- Windows (x64), MSI for organizations that deploy with MSI: [Simple-Issue-Tracker_0.3.7_Windows_x64.msi](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_Windows_x64.msi)
+- macOS (Apple Silicon and Intel, 10.15 or later): [issue-tracker_0.3.10_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.10_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_Windows_x64-setup.exe)
+
+Windows ships as the setup .exe only (no MSI since 0.3.9). If you installed from the MSI before, first remove Simple Issue Tracker in **Settings > Apps**, then run the .exe; installing both puts two copies of the app on the computer. Your data and settings stay.
 
 Windows install guide, step by step with screenshots (Korean): [guides/install-windows.ko.md](guides/install-windows.ko.md)
 
 Once installed, the app checks this repository for updates and verifies each download's signature before installing it.
+
+### Updating from 0.3.8 or earlier
+
+The update signing key changed in 0.3.9, so 0.3.8 and earlier cannot update by themselves. Download and run the installer above once; your data and settings stay, and automatic updates resume afterwards.
 
 ### Updating from 0.3.2
 
@@ -49,15 +54,20 @@ This repository holds only installers and update files, not source code. Simple 
 
 ## 내려받기
 
-최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.7 바로 받기:
+최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.10 바로 받기:
 
-- macOS (Apple Silicon·Intel, 10.15 이상): [Simple-Issue-Tracker_0.3.7_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_macOS_universal.dmg)
-- Windows (x64), 권장: [Simple-Issue-Tracker_0.3.7_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_Windows_x64-setup.exe)
-- Windows (x64), MSI 로 배포하는 조직용: [Simple-Issue-Tracker_0.3.7_Windows_x64.msi](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.7/Simple-Issue-Tracker_0.3.7_Windows_x64.msi)
+- macOS (Apple Silicon·Intel, 10.15 이상): [issue-tracker_0.3.10_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.10_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_Windows_x64-setup.exe)
+
+Windows 는 설치 파일(exe)만 제공합니다(0.3.9 부터 MSI 없음). 예전에 MSI 로 설치했다면 **설정 > 앱** 에서 Simple Issue Tracker 를 먼저 제거한 뒤 exe 로 설치하십시오. 둘 다 설치하면 앱이 두 곳에 따로 설치됩니다. 데이터와 설정은 그대로 남습니다.
 
 **Windows 설치 안내(처음 쓰는 분용, 화면 포함)**: [guides/install-windows.ko.md](guides/install-windows.ko.md)
 
 설치한 뒤에는 앱이 이 저장소에서 업데이트를 확인하고, 내려받은 파일의 서명을 확인한 뒤 설치합니다.
+
+### 0.3.8 이하에서 업데이트할 때
+
+0.3.9 에서 업데이트 서명 키가 바뀌어 0.3.8 이하는 스스로 업데이트하지 못합니다. 위 설치 파일을 한 번 직접 받아 설치해 주세요. 데이터와 설정은 그대로 남고, 이후로는 다시 자동 업데이트됩니다.
 
 ### 0.3.2 에서 업데이트할 때
 
