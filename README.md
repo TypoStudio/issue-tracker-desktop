@@ -9,10 +9,10 @@ A desktop app for Simple Issue Tracker, for macOS and Windows.
 
 ## Download
 
-The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.10:
+The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.11:
 
-- macOS (Apple Silicon and Intel, 10.15 or later): [issue-tracker_0.3.10_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_macOS_universal.dmg)
-- Windows (x64): [issue-tracker_0.3.10_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_Windows_x64-setup.exe)
+- macOS (Apple Silicon and Intel, 10.15 or later): [issue-tracker_0.3.11_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.11/issue-tracker_0.3.11_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.11_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.11/issue-tracker_0.3.11_Windows_x64-setup.exe)
 
 Windows ships as the setup .exe only (no MSI since 0.3.9). If you installed from the MSI before, first remove Simple Issue Tracker in **Settings > Apps**, then run the .exe; installing both puts two copies of the app on the computer. Your data and settings stay.
 
@@ -54,10 +54,10 @@ This repository holds only installers and update files, not source code. Simple 
 
 ## 내려받기
 
-최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.10 바로 받기:
+최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.11 바로 받기:
 
-- macOS (Apple Silicon·Intel, 10.15 이상): [issue-tracker_0.3.10_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_macOS_universal.dmg)
-- Windows (x64): [issue-tracker_0.3.10_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.10/issue-tracker_0.3.10_Windows_x64-setup.exe)
+- macOS (Apple Silicon·Intel, 10.15 이상): [issue-tracker_0.3.11_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.11/issue-tracker_0.3.11_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.11_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.11/issue-tracker_0.3.11_Windows_x64-setup.exe)
 
 Windows 는 설치 파일(exe)만 제공합니다(0.3.9 부터 MSI 없음). 예전에 MSI 로 설치했다면 **설정 > 앱** 에서 Simple Issue Tracker 를 먼저 제거한 뒤 exe 로 설치하십시오. 둘 다 설치하면 앱이 두 곳에 따로 설치됩니다. 데이터와 설정은 그대로 남습니다.
 
