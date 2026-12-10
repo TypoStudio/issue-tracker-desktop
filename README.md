@@ -102,6 +102,8 @@ The installers are not notarized by Apple or code-signed for Windows, so you'll 
 
 If Simple Issue Tracker helps you, you can support its development.
 
+- [Sponsor on GitHub](https://github.com/sponsors/TypoStudio)
+
 <a href="https://buymeacoffee.com/typ0s2d10"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="44"></a>
 
 ## License
@@ -213,6 +215,7 @@ Windows 는 설치 파일(exe)만 제공합니다(0.3.9 부터 MSI 없음). 예�
 Simple Issue Tracker 가 도움이 되었다면 후원으로 개발을 응원해 주세요.
 
 - [fairy.hada.io 에서 후원하기](https://fairy.hada.io/@simple-issue-tracker)
+- [GitHub Sponsors 에서 후원하기](https://github.com/sponsors/TypoStudio)
 
 <a href="https://buymeacoffee.com/typ0s2d10"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="44"></a>
 
