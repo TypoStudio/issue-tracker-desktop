@@ -4,7 +4,7 @@
 
 A desktop app for Simple Issue Tracker, for macOS and Windows.
 
-Intro page: [issue-tracker.typostudio.dev](https://issue-tracker.typostudio.dev)
+Intro page: [sitk.app](https://sitk.app)
 
 - Enter a server address to connect. You can register several servers and switch between them, and the app brings back what you had open when you start it again.
 - To use it on your own with no server, install the [Standalone](https://github.com/TypoStudio/issue-tracker-standalone) add-on from the app (Apple Silicon on macOS, x64 on Windows).
@@ -118,7 +118,7 @@ This repository holds only installers and update files, not source code. Simple 
 
 이슈트래커를 쓰는 데스크톱 앱입니다. macOS 와 Windows 에서 실행됩니다.
 
-소개 페이지: [issue-tracker.typostudio.dev](https://issue-tracker.typostudio.dev/ko/)
+소개 페이지: [sitk.app](https://sitk.app/ko/)
 
 - 서버 주소를 입력해 이슈트래커에 연결합니다. 여러 서버를 등록해 전환하며 쓸 수 있고, 다시 실행하면 열려 있던 화면을 복원합니다.
 - 서버 없이 혼자 쓰고 싶다면 [단독버전](https://github.com/TypoStudio/issue-tracker-standalone) 추가기능을 앱에서 설치할 수 있습니다(macOS 는 Apple Silicon 만, Windows 는 x64).
