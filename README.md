@@ -16,7 +16,7 @@ Intro page: [sitk.app](https://sitk.app)
 - Register several servers and open each in its own tab (macOS) or window (Windows). Open a new tab, duplicate a tab, or merge windows (macOS). Zoom in and out.
 - Your sign-ins are kept in the operating system's secure storage, so you stay signed in after a restart.
 - Sign in with Google or Slack through your regular browser.
-- The app is available in Korean and English.
+- The app is available in Korean, English and Japanese.
 
 **AI agents on your computer**
 
@@ -30,6 +30,8 @@ Intro page: [sitk.app](https://sitk.app)
 
 - Download a Gemma 4 model and run it on your computer, with no outside AI service. Downloads can be paused and resumed.
 - You can also use a GGUF model file you already have.
+- Search all of Hugging Face for a model, and run LoRA adapters on top of one.
+- In a chat with a work folder, the built-in model reads, searches and edits that folder's files too, within the chat's permission mode.
 
 **Working with agents**
 
@@ -67,6 +69,7 @@ Intro page: [sitk.app](https://sitk.app)
 
 - Set the performance level, and set how long the server waits before it sleeps once its windows are closed.
 - Remove the add-on and keep your data, or reset the data separately.
+- **Install so features can be changed** runs Standalone from the Issue Tracker source instead of the package, so you can change how the tracker works with no development setup: write the change as an issue in its IST project, move it to **Agent working**, and a coding agent on your computer makes it. Data is backed up first, source updates can be undone, and you can go back to the package at any time.
 
 ## Download
 
@@ -130,7 +133,7 @@ This repository holds only installers and update files, not source code. Simple 
 - 여러 서버를 등록해 서버마다 탭(macOS) 또는 창(Windows)으로 엽니다. 새 탭, 탭 복제, 창 통합(macOS)과 화면 확대·축소를 쓸 수 있습니다.
 - 로그인 정보는 운영체제의 보안 저장소에 보관되어, 다시 실행해도 로그인이 유지됩니다.
 - Google 과 Slack 로그인은 평소 쓰는 브라우저에서 합니다.
-- 한국어와 영어로 쓸 수 있습니다.
+- 한국어·영어·일본어로 쓸 수 있습니다.
 
 **내 컴퓨터의 AI 에이전트**
 
@@ -144,6 +147,8 @@ This repository holds only installers and update files, not source code. Simple 
 
 - Gemma 4 모델을 내려받아 외부 AI 서비스 없이 이 컴퓨터에서 실행합니다. 내려받기는 일시 중지했다가 이어서 받을 수 있습니다.
 - 이미 가지고 있는 GGUF 모델 파일도 쓸 수 있습니다.
+- Hugging Face 전체에서 모델을 검색하고, 모델 위에 LoRA 어댑터를 얹어 쓸 수 있습니다.
+- 작업 폴더를 고른 대화에서는 내장 모델도 대화의 권한 모드 안에서 그 폴더의 파일을 읽고 찾고 고칩니다.
 
 **에이전트와 일하기**
 
@@ -181,6 +186,7 @@ This repository holds only installers and update files, not source code. Simple 
 
 - 성능 수준을 정하고, 창을 모두 닫은 뒤 서버가 절전하기까지의 시간을 정할 수 있습니다.
 - 단독버전을 제거해도 데이터는 남기며, 데이터 초기화는 따로 할 수 있습니다.
+- **기능 수정 가능하게 설치**는 패키지 대신 이슈트래커 소스로 단독버전을 실행해, 개발 환경 없이도 이슈트래커가 동작하는 방식을 고칠 수 있게 합니다. 바꿀 내용을 IST 프로젝트에 이슈로 적어 **에이전트 작업** 상태로 옮기면 이 컴퓨터의 코딩 에이전트가 고칩니다. 데이터는 먼저 백업하고, 소스 업데이트는 되돌릴 수 있으며, 언제든 패키지로 돌아갈 수 있습니다.
 
 ## 내려받기
 
