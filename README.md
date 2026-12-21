@@ -4,7 +4,7 @@
 
 A desktop app for Simple Issue Tracker, for macOS and Windows.
 
-Intro page: [sitk.app](https://sitk.app)
+Intro page: [sitk.app](https://sitk.app) · Live demo: [demo.sitk.app/_/GUIDE](https://demo.sitk.app/_/GUIDE) (read-only, no sign-in)
 
 - Enter a server address to connect. You can register several servers and switch between them, and the app brings back what you had open when you start it again.
 - To use it on your own with no server, install the [Standalone](https://github.com/TypoStudio/issue-tracker-standalone) add-on from the app (Apple Silicon on macOS, x64 on Windows).
@@ -73,10 +73,10 @@ Intro page: [sitk.app](https://sitk.app)
 
 ## Download
 
-The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.15:
+The latest version is on the [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) page. Direct links for 0.3.17:
 
-- macOS (Apple Silicon and Intel, 10.15 or later): [issue-tracker_0.3.15_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.15/issue-tracker_0.3.15_macOS_universal.dmg)
-- Windows (x64): [issue-tracker_0.3.15_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.15/issue-tracker_0.3.15_Windows_x64-setup.exe)
+- macOS (Apple Silicon and Intel, 10.15 or later): [issue-tracker_0.3.17_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.17/issue-tracker_0.3.17_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.17_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.17/issue-tracker_0.3.17_Windows_x64-setup.exe)
 
 Windows ships as the setup .exe only (no MSI since 0.3.9). If you installed from the MSI before, first remove Simple Issue Tracker in **Settings > Apps**, then run the .exe; installing both puts two copies of the app on the computer. Your data and settings stay.
 
@@ -121,7 +121,7 @@ This repository holds only installers and update files, not source code. Simple 
 
 이슈트래커를 쓰는 데스크톱 앱입니다. macOS 와 Windows 에서 실행됩니다.
 
-소개 페이지: [sitk.app](https://sitk.app/ko/)
+소개 페이지: [sitk.app](https://sitk.app/ko/) · 라이브 데모: [demo.sitk.app/_/GUIDE](https://demo.sitk.app/_/GUIDE) (읽기 전용, 로그인 없이)
 
 - 서버 주소를 입력해 이슈트래커에 연결합니다. 여러 서버를 등록해 전환하며 쓸 수 있고, 다시 실행하면 열려 있던 화면을 복원합니다.
 - 서버 없이 혼자 쓰고 싶다면 [단독버전](https://github.com/TypoStudio/issue-tracker-standalone) 추가기능을 앱에서 설치할 수 있습니다(macOS 는 Apple Silicon 만, Windows 는 x64).
@@ -190,10 +190,10 @@ This repository holds only installers and update files, not source code. Simple 
 
 ## 내려받기
 
-최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.15 바로 받기:
+최신 버전은 [Releases](https://github.com/TypoStudio/issue-tracker-desktop/releases/latest) 에 있습니다. 0.3.17 바로 받기:
 
-- macOS (Apple Silicon·Intel, 10.15 이상): [issue-tracker_0.3.15_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.15/issue-tracker_0.3.15_macOS_universal.dmg)
-- Windows (x64): [issue-tracker_0.3.15_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.15/issue-tracker_0.3.15_Windows_x64-setup.exe)
+- macOS (Apple Silicon·Intel, 10.15 이상): [issue-tracker_0.3.17_macOS_universal.dmg](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.17/issue-tracker_0.3.17_macOS_universal.dmg)
+- Windows (x64): [issue-tracker_0.3.17_Windows_x64-setup.exe](https://github.com/TypoStudio/issue-tracker-desktop/releases/download/v0.3.17/issue-tracker_0.3.17_Windows_x64-setup.exe)
 
 Windows 는 설치 파일(exe)만 제공합니다(0.3.9 부터 MSI 없음). 예전에 MSI 로 설치했다면 **설정 > 앱** 에서 Simple Issue Tracker 를 먼저 제거한 뒤 exe 로 설치하십시오. 둘 다 설치하면 앱이 두 곳에 따로 설치됩니다. 데이터와 설정은 그대로 남습니다.
 
