@@ -113,7 +113,7 @@ If Simple Issue Tracker helps you, you can support its development.
 
 ## License
 
-This repository holds only installers and update files, not source code. Simple Issue Tracker is licensed under `LICENSE` (FSL-1.1-ALv2). Open-source components included in the app follow their own licenses.
+This repository holds only installers and update files, not source code; the source is at [TypoStudio/issue-tracker](https://github.com/TypoStudio/issue-tracker). Simple Issue Tracker is licensed under `LICENSE` (AGPL-3.0-only). Releases up to app 0.3.17, Standalone 0.1.18 and API 1.14.3 came out under the Functional Source License (FSL-1.1-ALv2) and keep those terms. Open-source components included in the app follow their own licenses.
 
 <a id="korean"></a>
 
@@ -231,4 +231,4 @@ Simple Issue Tracker 가 도움이 되었다면 후원으로 개발을 응원해
 
 ## 라이선스
 
-이 저장소에는 설치 파일과 업데이트 파일만 있으며 소스 코드는 없습니다. Simple Issue Tracker 의 라이선스는 `LICENSE`(FSL-1.1-ALv2)입니다. 앱에 포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다.
+이 저장소에는 설치 파일과 업데이트 파일만 있으며 소스 코드는 [TypoStudio/issue-tracker](https://github.com/TypoStudio/issue-tracker)에 있습니다. Simple Issue Tracker 의 라이선스는 `LICENSE`(AGPL-3.0-only)입니다. 앱 0.3.17, 단독버전 0.1.18, API 1.14.3 까지의 릴리스는 Functional Source License(FSL-1.1-ALv2)로 나왔으며 그 조건이 그대로 유지됩니다. 앱에 포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다.
